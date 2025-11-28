@@ -1,0 +1,8 @@
+Date,MaterialID,MaterialName,StockLevel,Consumption,ReorderPoint
+2023-01-01,M001,Steel Sheet,5000,200,1000
+2023-01-02,M001,Steel Sheet,4800,210,1000
+2023-01-03,M001,Steel Sheet,4590,190,1000
+2023-01-04,M001,Steel Sheet,4400,220,1000
+2023-01-05,M001,Steel Sheet,4180,205,1000
+2023-01-06,M001,Steel Sheet,3975,215,1000
+2023-01-07,M001,Steel Sheet,3760,195,1000

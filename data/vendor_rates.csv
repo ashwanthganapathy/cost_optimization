@@ -1,0 +1,7 @@
+VendorID,VendorName,MaterialID,Date,RatePerUnit,LeadTimeDays
+V001,SteelCorp,M001,2023-01-01,50.00,5
+V002,MetalWorks,M001,2023-01-01,52.00,3
+V001,SteelCorp,M001,2023-02-01,51.50,5
+V002,MetalWorks,M001,2023-02-01,51.00,3
+V001,SteelCorp,M001,2023-03-01,49.00,5
+V002,MetalWorks,M001,2023-03-01,53.00,3
